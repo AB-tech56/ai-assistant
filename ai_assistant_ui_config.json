@@ -1,0 +1,11 @@
+{
+  "geometry": "1272x680+-5+0",
+  "auto_speak": true,
+  "hands_free_mode": false,
+  "debug_visible": true,
+  "voice_choice": "cs-CZ-AntoninNeural",
+  "stt_timeout": 10.0,
+  "stt_phrase_time_limit": 15.0,
+  "stt_pause_threshold": 0.8,
+  "hands_free_delay_ms": 1500
+}
